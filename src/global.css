@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@plugin '@midudev/tailwind-animations';
+
+/* Estilos globales */
+h1 {
+  font-size: 20rem;
+  line-height: 1;
+  font-weight: 900;
+  text-align: center;
+  color: white;
+  transform: scaleY(1.8);
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Fuentes personalizadas */
+@font-face {
+  font-family: 'EricaOne';
+  src: url('/src/assets/fonts/EricaOne-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Noto';
+  src: url('/src/assets/fonts/NotoKufiArabic-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'NotoLight';
+  src: url('/src/assets/fonts/NotoKufiArabic-Light.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'NotoExtraLight';
+  src: url('/src/assets/fonts/NotoKufiArabic-ExtraLight.ttf') format('truetype');
+}
+
+/* Extiende el tema de Tailwind v4 */
+@theme {
+  --font-family-EricaOne: EricaOne, sans-serif;
+  --font-family-Noto: Noto, sans-serif;
+  --font-family-NotoLight: NotoLight, sans-serif;
+  --font-family-NotoExtraLight: NotoExtraLight, sans-serif;
+}
