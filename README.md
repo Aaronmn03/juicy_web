@@ -1,6 +1,6 @@
 # Juicy Web 🍹
 
-Juicy Web es una página web desarrollada a partir de una plantilla de Figma, con fines educativos. El proyecto busca explorar la conversión de diseño visual a código funcional y mejorar habilidades en desarrollo front-end.
+Juicy Web es una página web desarrollada a partir de una plantilla de Figma de @uiuxzaid, con fines educativos. El proyecto busca explorar la conversión de diseño visual a código funcional y mejorar habilidades en desarrollo front-end.
 
 ---
 
